@@ -1,11 +1,14 @@
 # Thành viên và phân công · Day 28
 
-- Tên nhóm
-- Mã nhóm dùng cho evalkit và giao diện
+- Tên nhóm: ABCXYZ (Lớp lv2)
+- Mã nhóm dùng cho evalkit và giao diện: `ABCXYZ`
 
 | Họ và tên | MSSV | Vai trò | Phần việc |
 | --- | --- | --- | --- |
-| | | | |
+| Nguyễn Xuân Lam | 2A202604051 | P1 · Trưởng đánh giá | Chạy `evalkit`, giữ `metrics_repro.md` và `slices.md`, triage 10 ca + phản biện 5 ca P2 |
+| Nguyễn Bình Anh | 2A202604063 | P2 · Trưởng phân loại | Giữ `triage.json` (gộp 40/40) và `sample40.json`, triage 10 ca + phản biện 5 ca P3 |
+| Lê Quang Vinh | 2A202604059 | P3 · Trưởng sửa nhãn (kiêm Điều phối) | Giữ `TEAM.md`, `fixes.csv` (≤ 30 thao tác), điều phối mốc nộp & tag (`fixes-d28`, `nop-d28`), triage 10 ca + phản biện 5 ca P4 |
+| Nguyễn Tuấn Minh | 2A202603349 | P4 · Trưởng báo cáo | Giữ `report/team/group_report.md`, `decision.md`, `present.pdf`, triage 10 ca + phản biện 5 ca P1 |
 
 | Mã | Vai trò | Dẫn chặng | Việc chính |
 | --- | --- | --- | --- |
